@@ -1,0 +1,34 @@
+# T3 Labs: ink, ember and bone from t3labs.io
+mode = "dark"
+
+accent = "#ff4d00"
+selection = "#3a1a0a"
+selection_foreground = "#0a0a09"
+selection_background = "#ff4d00"
+muted = "#5c5750"
+
+background = "#0a0a09"
+dark_background = "#070706"
+darker_background = "#040403"
+lighter_background = "#1a1917"
+
+foreground = "#ece8e1"
+dark_foreground = "#8c8378"
+light_foreground = "#d6d1c8"
+bright_foreground = "#f7f4ef"
+
+red = "#e5484d"
+yellow = "#fabb00"
+orange = "#ff4d00"
+green = "#a1c181"
+cyan = "#7cc4b8"
+blue = "#7ea6d8"
+magenta = "#d58bb4"
+brown = "#8a2c0a"
+
+bright_red = "#ff6b6b"
+bright_yellow = "#ffd25e"
+bright_green = "#bbd89a"
+bright_cyan = "#9ed8cd"
+bright_blue = "#a3c1e8"
+bright_magenta = "#e7a8cb"
